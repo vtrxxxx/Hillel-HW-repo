@@ -1,0 +1,15 @@
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+h1{
+    margin-inline: auto;
+
+}
